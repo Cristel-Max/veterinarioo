@@ -1,0 +1,132 @@
+.admin-stats-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.admin-insights-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.admin-chart-card,
+.admin-activity-card {
+  min-width: 0;
+}
+
+.admin-chart {
+  display: grid;
+  gap: 13px;
+}
+
+.admin-chart-row {
+  display: grid;
+  gap: 6px;
+}
+
+.admin-chart-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #647773;
+  font-size: 11px;
+}
+
+.admin-chart-label strong {
+  color: var(--ink);
+}
+
+.admin-chart-track {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #edf2ef;
+}
+
+.admin-chart-bar {
+  display: block;
+  height: 100%;
+  min-width: 0;
+  border-radius: inherit;
+  transition: width .2s ease;
+}
+
+.admin-chart-bar.mint { background: #5da897; }
+.admin-chart-bar.peach { background: #f0ad79; }
+.admin-chart-bar.lilac { background: #9a8ec1; }
+.admin-chart-bar.muted { background: #aebbb7; }
+
+.admin-chart-footnote {
+  margin: 15px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.admin-activity-list {
+  display: grid;
+}
+
+.admin-activity-item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 10px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.admin-activity-item:last-child {
+  border-bottom: 0;
+}
+
+.admin-activity-dot {
+  width: 8px;
+  height: 8px;
+  margin-top: 4px;
+  border-radius: 50%;
+}
+
+.admin-activity-dot.mint { background: #5da897; }
+.admin-activity-dot.peach { background: #f0ad79; }
+.admin-activity-dot.lilac { background: #9a8ec1; }
+
+.admin-activity-item strong,
+.admin-activity-item span {
+  display: block;
+}
+
+.admin-activity-item strong {
+  color: var(--ink);
+  font-size: 11px;
+}
+
+.admin-activity-item div span,
+.admin-activity-item time {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.admin-activity-item time {
+  white-space: nowrap;
+}
+
+@media (max-width: 1050px) {
+  .admin-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .admin-stats-grid,
+  .admin-insights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-activity-item {
+    grid-template-columns: 36px minmax(0, 1fr);
+  }
+
+  .admin-activity-item time {
+    grid-column: 2;
+  }
+}

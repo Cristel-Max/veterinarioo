@@ -1,0 +1,41 @@
+{
+  "name": "vetcare-clinica-veterinaria",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "concurrently -k -n API,WEB -c cyan,green \"npm:api\" \"npm:start:web\"",
+    "start:web": "ng serve --open",
+    "api": "node server/index.js",
+    "build": "ng build",
+    "serve:prod": "ng build && node -e \"process.env.NODE_ENV='production';require('./server/index.js')\"",
+    "test:api": "node --test server/test/api.test.js",
+    "watch": "ng build --watch --configuration development"
+  },
+  "dependencies": {
+    "@angular/animations": "^17.3.12",
+    "@angular/common": "^17.3.12",
+    "@angular/compiler": "^17.3.12",
+    "@angular/core": "^17.3.12",
+    "@angular/forms": "^17.3.12",
+    "@angular/platform-browser": "^17.3.12",
+    "@angular/platform-browser-dynamic": "^17.3.12",
+    "@angular/router": "^17.3.12",
+    "bcryptjs": "^2.4.3",
+    "bootstrap": "^5.3.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "qrcode": "^1.5.4",
+    "rxjs": "~7.8.1",
+    "tslib": "^2.6.2",
+    "zone.js": "~0.14.4"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^17.3.12",
+    "@angular/cli": "^17.3.12",
+    "@angular/compiler-cli": "^17.3.12",
+    "@types/qrcode": "^1.5.5",
+    "concurrently": "^9.1.0",
+    "typescript": "~5.4.5"
+  }
+}

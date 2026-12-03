@@ -1,0 +1,104 @@
+:host {
+  display: block;
+}
+
+.pet-profile-card {
+  display: grid;
+  grid-template-columns: minmax(120px, 170px) minmax(0, 1fr);
+  gap: 18px;
+  margin-top: 16px;
+}
+
+.pet-profile-photo {
+  min-height: 150px;
+}
+
+.pet-profile-facts h2 {
+  margin: 0;
+  color: #183c48;
+  font-size: 19px;
+}
+
+.pet-profile-facts > p {
+  margin: 5px 0 12px;
+  color: #718985;
+  font-size: 12px;
+}
+
+.pet-profile-facts dl,
+.pet-owner-card dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 14px;
+  margin: 0;
+}
+
+.pet-profile-facts dl > div,
+.pet-owner-card dl > div {
+  min-width: 0;
+}
+
+.pet-profile-facts dt,
+.pet-owner-card dt {
+  color: #80928e;
+  font-size: 10px;
+}
+
+.pet-profile-facts dd,
+.pet-owner-card dd {
+  overflow-wrap: anywhere;
+  margin: 2px 0 0;
+  color: #315854;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.pet-owner-card {
+  margin-top: 14px;
+}
+
+.pet-owner-card .card-heading {
+  margin-bottom: 14px;
+}
+
+.pet-owner-card dd a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.pet-owner-card dd a:hover {
+  color: #378578;
+  text-decoration: underline;
+}
+
+.pet-print-actions {
+  margin-top: 14px;
+}
+
+.detail-records p strong {
+  display: inline;
+  color: #607873;
+}
+
+@media (max-width: 560px) {
+  .pet-profile-card {
+    grid-template-columns: 1fr;
+  }
+
+  .pet-profile-photo {
+    min-height: 0;
+  }
+
+  .pet-profile-facts dl,
+  .pet-owner-card dl {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  .pet-profile-card,
+  .pet-owner-card,
+  .pet-print-actions {
+    display: none !important;
+  }
+}

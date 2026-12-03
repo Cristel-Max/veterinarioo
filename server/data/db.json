@@ -1,0 +1,366 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "fullName": "Administrador VetCare",
+      "email": "admin@vetcare.com",
+      "phone": "900 000 030",
+      "role": "Administrador",
+      "passwordHash": "$2a$10$.8eRT8ErbujJL3uSGtHtxe/UHj2lDyKdW.CClcgQr2dnn1brhHIW.",
+      "createdAt": "2026-11-29T22:42:18.913Z"
+    },
+    {
+      "id": "user-vet",
+      "fullName": "Dra. Valeria Cruz",
+      "email": "vet@vetcare.pe",
+      "phone": "900 000 002",
+      "role": "Veterinario",
+      "passwordHash": "$2a$10$cjX9D9NGpsoYObcRUJMCgufPUYJcPK54KyM2AIuuzaciksrR6.iXG",
+      "createdAt": "2026-11-29T22:42:18.913Z"
+    },
+    {
+      "id": "user-maria",
+      "fullName": "María Torres",
+      "email": "maria@email.com",
+      "phone": "987 654 321",
+      "role": "Cliente",
+      "passwordHash": "$2a$10$xBAMBa0TCg5mx3Ad6ixLNOYTZBC8IkPM7QqdTJem7simR8aKaiuX2",
+      "createdAt": "2026-11-29T22:42:18.913Z"
+    }
+  ],
+  "pets": [
+    {
+      "id": "pet-luna",
+      "name": "Luna",
+      "species": "Perro",
+      "breed": "Mestiza",
+      "age": 3,
+      "sex": "Hembra",
+      "owner": {
+        "id": "user-maria",
+        "fullName": "María Torres",
+        "phone": "987 654 321",
+        "email": "maria@email.com"
+      },
+      "digitalId": {
+        "code": "VC-2026-000001",
+        "issuedAt": "2026-10-20T10:00:00.000Z"
+      },
+      "createdAt": "2026-10-20T10:00:00.000Z",
+      "photoMimeType": null,
+      "photoUrl": null
+    },
+    {
+      "id": "pet-rocky",
+      "name": "Rocky",
+      "species": "Perro",
+      "breed": "Labrador",
+      "age": 5,
+      "sex": "Macho",
+      "owner": {
+        "id": "owner-3",
+        "fullName": "Paola Díaz",
+        "phone": "999 111 222",
+        "email": "paola@email.com"
+      },
+      "digitalId": {
+        "code": "VC-2026-000003",
+        "issuedAt": "2026-10-25T10:00:00.000Z"
+      },
+      "createdAt": "2026-10-25T10:00:00.000Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "appt-1",
+      "petId": "pet-luna",
+      "date": "2026-11-30",
+      "time": "10:00",
+      "reason": "Control general",
+      "service": "Consulta general",
+      "status": "Confirmada",
+      "createdAt": "2026-11-29T22:42:18.913Z"
+    },
+    {
+      "id": "appointment-1796303803408-r8nms",
+      "petId": "pet-luna",
+      "date": "2026-12-03",
+      "time": "15:00",
+      "reason": "cuidado es nervioso",
+      "service": "Desparasitación",
+      "serviceOption": "Perro",
+      "status": "Confirmada",
+      "createdAt": "2026-12-03T13:16:43.407Z"
+    }
+  ],
+  "records": [
+    {
+      "id": "record-1",
+      "petId": "pet-luna",
+      "date": "2026-10-20",
+      "reason": "Control general",
+      "diagnosis": "Buen estado de salud. Peso adecuado.",
+      "treatment": "Desparasitación preventiva.",
+      "veterinarian": "Dra. Valeria Cruz"
+    },
+    {
+      "id": "record-3",
+      "petId": "pet-luna",
+      "date": "2026-09-12",
+      "reason": "Vacunación",
+      "diagnosis": "Paciente estable.",
+      "treatment": "Vacuna anual aplicada.",
+      "veterinarian": "Dra. Valeria Cruz"
+    }
+  ],
+  "siteContent": {
+    "draft": {
+      "logo": {
+        "src": "assets/images/logo-vetcare.png",
+        "alt": "VetCare, clínica veterinaria"
+      },
+      "hero": {
+        "kicker": "CUIDADO CERCANO PARA CADA MASCOTA",
+        "title": "Cuidado experto para cada etapa de su vida",
+        "description": "Atención veterinaria integral, cercana y confiable para tu mascota.",
+        "primaryCta": "Reservar una cita",
+        "secondaryCta": "Conocer servicios",
+        "image": "assets/images/clinica-vetcare.png",
+        "imageAlt": "Veterinaria atendiendo a un perro con su familia y un gato"
+      },
+      "trustPoints": [
+        "Atención personalizada",
+        "Profesionales calificados",
+        "Citas organizadas"
+      ],
+      "about": {
+        "kicker": "CONOCE VETCARE",
+        "title": "La salud de tu mascota también es parte de tu familia",
+        "description": "VetCare busca facilitar el cuidado veterinario al organizar el registro de mascotas, las citas y sus atenciones en un solo lugar.",
+        "mission": "Promover una atención responsable y cercana para las mascotas.",
+        "vision": "Hacer más sencilla la organización del cuidado veterinario.",
+        "values": "Compromiso, respeto y empatía por cada paciente."
+      },
+      "services": [
+        {
+          "slug": "consulta-general",
+          "title": "Consulta general",
+          "description": "Evaluación integral para cuidar su salud y bienestar.",
+          "image": "assets/images/servicios/consulta-general.png",
+          "imageAlt": "Veterinaria atendiendo a un perro",
+          "purpose": "Revisión veterinaria para conversar sobre síntomas y resolver dudas.",
+          "includes": [
+            "Evaluación física general",
+            "Revisión de síntomas",
+            "Recomendaciones de cuidado"
+          ],
+          "duration": "Aprox. 30 min",
+          "choices": [
+            "Perro",
+            "Gato"
+          ]
+        },
+        {
+          "slug": "vacunacion",
+          "title": "Vacunación",
+          "description": "Protección preventiva para tu mascota.",
+          "image": "assets/images/servicios/vacunacion.png",
+          "imageAlt": "Perro recibiendo atención para su vacunación",
+          "purpose": "Revisa con el equipo veterinario qué vacuna corresponde y cuándo aplicarla.",
+          "includes": [
+            "Revisión previa",
+            "Registro de la atención",
+            "Orientación sobre vacunas"
+          ],
+          "duration": "Aprox. 20 min",
+          "choices": [
+            "Perro",
+            "Gato"
+          ]
+        },
+        {
+          "slug": "desparasitacion",
+          "title": "Desparasitación",
+          "description": "Prevención y control de parásitos.",
+          "image": "assets/images/servicios/desparasitacion.png",
+          "imageAlt": "Veterinaria revisando a una mascota",
+          "purpose": "El equipo veterinario orienta el cuidado según la especie y las características de tu mascota.",
+          "includes": [
+            "Evaluación básica",
+            "Indicaciones para casa",
+            "Orientación según la mascota"
+          ],
+          "duration": "Aprox. 20 min",
+          "choices": [
+            "Perro",
+            "Gato"
+          ]
+        },
+        {
+          "slug": "bano-cuidado",
+          "title": "Baño y cuidado",
+          "description": "Higiene y cuidado para su bienestar.",
+          "image": "assets/images/servicios/bano-cuidado.png",
+          "imageAlt": "Perro recibiendo un baño y cuidado",
+          "purpose": "Una sesión de higiene adaptada al tamaño, tipo de pelaje y necesidades de tu mascota.",
+          "includes": [
+            "Baño según tipo de pelaje",
+            "Secado y cepillado",
+            "Revisión visual de piel"
+          ],
+          "duration": "Varía según tamaño",
+          "choices": [
+            "Tamaño pequeño",
+            "Tamaño mediano",
+            "Tamaño grande"
+          ]
+        }
+      ],
+      "specialists": [],
+      "gallery": [],
+      "contact": {
+        "title": "Contacto",
+        "description": "¿Tienes dudas? Regístrate o inicia sesión para solicitar una cita.",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "openingHours": ""
+      },
+      "socialLinks": {
+        "facebook": "",
+        "instagram": "",
+        "whatsapp": "",
+        "tiktok": ""
+      },
+      "footer": {
+        "description": "Cuidamos el bienestar de tu mascota y te ayudamos a organizar sus citas y atenciones.",
+        "copyright": "© 2026 VetCare. Proyecto académico."
+      }
+    },
+    "published": {
+      "logo": {
+        "src": "assets/images/logo-vetcare.png",
+        "alt": "VetCare, clínica veterinaria"
+      },
+      "hero": {
+        "kicker": "CUIDADO CERCANO PARA CADA MASCOTA",
+        "title": "Cuidado experto para cada etapa de su vida",
+        "description": "Atención veterinaria integral, cercana y confiable para tu mascota.",
+        "primaryCta": "Reservar una cita",
+        "secondaryCta": "Conocer servicios",
+        "image": "assets/images/clinica-vetcare.png",
+        "imageAlt": "Veterinaria atendiendo a un perro con su familia y un gato"
+      },
+      "trustPoints": [
+        "Atención personalizada",
+        "Profesionales calificados",
+        "Citas organizadas"
+      ],
+      "about": {
+        "kicker": "CONOCE VETCARE",
+        "title": "La salud de tu mascota también es parte de tu familia",
+        "description": "VetCare busca facilitar el cuidado veterinario al organizar el registro de mascotas, las citas y sus atenciones en un solo lugar.",
+        "mission": "Promover una atención responsable y cercana para las mascotas.",
+        "vision": "Hacer más sencilla la organización del cuidado veterinario.",
+        "values": "Compromiso, respeto y empatía por cada paciente."
+      },
+      "services": [
+        {
+          "slug": "consulta-general",
+          "title": "Consulta general",
+          "description": "Evaluación integral para cuidar su salud y bienestar.",
+          "image": "assets/images/servicios/consulta-general.png",
+          "imageAlt": "Veterinaria atendiendo a un perro",
+          "purpose": "Revisión veterinaria para conversar sobre síntomas y resolver dudas.",
+          "includes": [
+            "Evaluación física general",
+            "Revisión de síntomas",
+            "Recomendaciones de cuidado"
+          ],
+          "duration": "Aprox. 30 min",
+          "choices": [
+            "Perro",
+            "Gato"
+          ]
+        },
+        {
+          "slug": "vacunacion",
+          "title": "Vacunación",
+          "description": "Protección preventiva para tu mascota.",
+          "image": "assets/images/servicios/vacunacion.png",
+          "imageAlt": "Perro recibiendo atención para su vacunación",
+          "purpose": "Revisa con el equipo veterinario qué vacuna corresponde y cuándo aplicarla.",
+          "includes": [
+            "Revisión previa",
+            "Registro de la atención",
+            "Orientación sobre vacunas"
+          ],
+          "duration": "Aprox. 20 min",
+          "choices": [
+            "Perro",
+            "Gato"
+          ]
+        },
+        {
+          "slug": "desparasitacion",
+          "title": "Desparasitación",
+          "description": "Prevención y control de parásitos.",
+          "image": "assets/images/servicios/desparasitacion.png",
+          "imageAlt": "Veterinaria revisando a una mascota",
+          "purpose": "El equipo veterinario orienta el cuidado según la especie y las características de tu mascota.",
+          "includes": [
+            "Evaluación básica",
+            "Indicaciones para casa",
+            "Orientación según la mascota"
+          ],
+          "duration": "Aprox. 20 min",
+          "choices": [
+            "Perro",
+            "Gato"
+          ]
+        },
+        {
+          "slug": "bano-cuidado",
+          "title": "Baño y cuidado",
+          "description": "Higiene y cuidado para su bienestar.",
+          "image": "assets/images/servicios/bano-cuidado.png",
+          "imageAlt": "Perro recibiendo un baño y cuidado",
+          "purpose": "Una sesión de higiene adaptada al tamaño, tipo de pelaje y necesidades de tu mascota.",
+          "includes": [
+            "Baño según tipo de pelaje",
+            "Secado y cepillado",
+            "Revisión visual de piel"
+          ],
+          "duration": "Varía según tamaño",
+          "choices": [
+            "Tamaño pequeño",
+            "Tamaño mediano",
+            "Tamaño grande"
+          ]
+        }
+      ],
+      "specialists": [],
+      "gallery": [],
+      "contact": {
+        "title": "Contacto",
+        "description": "¿Tienes dudas? Regístrate o inicia sesión para solicitar una cita.",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "openingHours": ""
+      },
+      "socialLinks": {
+        "facebook": "",
+        "instagram": "",
+        "whatsapp": "",
+        "tiktok": ""
+      },
+      "footer": {
+        "description": "Cuidamos el bienestar de tu mascota y te ayudamos a organizar sus citas y atenciones.",
+        "copyright": "© 2026 VetCare. Proyecto académico."
+      }
+    },
+    "draftUpdatedAt": null,
+    "publishedAt": null
+  }
+}

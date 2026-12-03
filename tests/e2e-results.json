@@ -1,0 +1,206 @@
+{
+  "total": 40,
+  "passed": 40,
+  "results": [
+    {
+      "name": "RT-01 La portada pública carga sin sesión",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "RT-02 Ruta inexistente muestra la página 404",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "RT-03 Ruta con parámetro (/servicios/:slug) y salto a sección",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GD-01 AuthGuard: /app/citas sin sesión redirige al login con returnUrl",
+      "ok": true,
+      "detail": "http://localhost:3100/acceso?returnUrl=%2Fapp%2Fcitas"
+    },
+    {
+      "name": "JW-01 Credenciales incorrectas muestran error de la API",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GD-02 Tras iniciar sesión vuelve a la ruta pedida (/app/citas)",
+      "ok": true,
+      "detail": "http://localhost:3100/app/citas"
+    },
+    {
+      "name": "JW-02 El JWT queda guardado en localStorage con rol y expiración",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "JW-03 Interceptor: /auth/login no lleva token",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "JW-04 Interceptor: las demás peticiones llevan \"Authorization: Bearer\"",
+      "ok": true,
+      "detail": "3 peticiones"
+    },
+    {
+      "name": "GD-03 LoginGuard: con sesión activa /acceso redirige a /app",
+      "ok": true,
+      "detail": "http://localhost:3100/app"
+    },
+    {
+      "name": "RL-01 El administrador carga el panel de administración",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "RL-02 El menú muestra \"Usuarios\" solo al administrador (directiva appHasRole)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API-01 GET /users: tabla dinámica con usuarios",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API-02 POST /users: crea un veterinario",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API-03 PUT /users/:id: edita el usuario",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API-04 El administrador no puede eliminarse a sí mismo (sin botón)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API-05 DELETE /users/:id: elimina el usuario",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API-06 POST /pets: registra la mascota y muestra su DNI digital con QR",
+      "ok": true,
+      "detail": "VC-2026-000004"
+    },
+    {
+      "name": "API-07 PUT /pets/:id: edita la mascota",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "RT-04 Ruta anidada con parámetro /app/mascotas/:id muestra la ficha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API-08 Error 404 de la API se muestra con mensaje legible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API-09 DELETE /pets/:id: elimina la mascota",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "JW-05 Cerrar sesión elimina el JWT",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "RL-03 El veterinario carga su propio panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "RL-04 El veterinario no ve \"Usuarios\" en el menú",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GD-04 RoleGuard: el veterinario en /app/usuarios ve \"Acceso denegado\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "RL-05 El veterinario ve todas las mascotas y no puede eliminar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API-10 POST /records: el veterinario registra una atención",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "RL-06 El cliente carga su panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GD-05 RoleGuard: el cliente en /app/usuarios ve \"Acceso denegado\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "RL-07 El cliente solo ve sus mascotas (sin Milo ni Rocky) y no puede eliminar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "RL-08 El cliente consulta el historial pero no ve el formulario de registro",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API-11 POST /appointments: el cliente reserva una cita",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API-12 GET /appointments/availability: el horario reservado queda deshabilitado",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API-13 PUT /appointments/:id: cancelar libera el horario",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API-14 PUT /auth/me: el cliente actualiza su perfil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "RT-05 Ruta inexistente dentro de /app muestra 404 sin perder el menú",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "JW-06 Token vencido: el AuthGuard redirige al login con aviso de sesión expirada",
+      "ok": true,
+      "detail": "http://localhost:3100/acceso?returnUrl=%2Fapp%2Fmascotas&expired=1"
+    },
+    {
+      "name": "JW-07 Token con firma inválida: el interceptor recibe 401, cierra la sesión y redirige",
+      "ok": true,
+      "detail": "http://localhost:3100/acceso?expired=1&returnUrl=%2Fapp%2Fmascotas"
+    },
+    {
+      "name": "UI-01 En móvil aparece la barra de navegación inferior",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
